@@ -7,7 +7,7 @@ const program = require('commander')
 // // // //
 
 // Citation URL components
-const CITATION_URL_ROOT = 'http://www.citationmachine.net/'
+const CITATION_URL_ROOT = 'https://www.citationmachine.net/'
 const CITATION_URL_SUFFIX_WEBSITE = '/cite-a-website'
 const CITATION_URL_SUFFIX_BOOK = '/cite-a-book'
 
